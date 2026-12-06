@@ -1,6 +1,6 @@
 {
   "name": "@ignotuss/dsh-desktop-bridge",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Token-authenticated loopback HTTP API that lets any local program drive the sessions of a running DSH (DeepSeek Harness) host",
   "type": "module",
   "main": "src/index.js",

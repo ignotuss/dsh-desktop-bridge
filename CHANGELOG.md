@@ -1,6 +1,11 @@
 # Changelog
 
-## Unreleased
+## 0.1.1 — 2026-12-06
+
+First release built from the merged `#1` and `#2` work. The published `0.1.0`
+predates the `sessionController` compatibility fix, so it fails against DSH
+releases that no longer provide `inspect`; this release is the first one that
+reads events through `events` and sends prompts with the `queue` mode.
 
 **Fixed**
 
